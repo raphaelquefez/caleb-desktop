@@ -1,0 +1,81 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+src-tauri/target/
+*.tsbuildinfo
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Modelos de IA e bases offline pesadas (LLM, visão, STT, TTS, reranker, Kiwix)
+*.gguf
+*.bin
+*.onnx
+*.onnx_data
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.zim
+*.part
+
+# Binários baixados e runtimes nativos (KoboldCpp, CUDA, ONNX Runtime, whisper.cpp, eSpeak NG)
+/CALEB.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.lib
+*.rlib
+
+# Pastas locais de modelos e runtimes (sem barra final também cobre NTFS Junctions no Windows)
+/Modelos
+/Modelos/
+/motor_python
+/motor_python/
+/Motor_Organização/
+/BANCO_DADOS_WIKIPEDIA/
+/Conhecimento/
+espeak-ng-data/
+whisper_runtime/
+whisper_ggml/
+kokoro_tts/
+
+# Dados e configurações gerados em tempo de execução pelo usuário
+voice_config.json
+*.log
+*.wav
+logs/
+sessions/
+sessoes/
+diario/
+diarios/
+notas/
+Notas_Caleb/
+cache/
+.cache/
+tmp/
+temp/
+
+# Sistema operacional e arquivos temporários
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Documentação interna / rascunhos locais fora do portfólio
+MAPA_DO_PROJETO.md
+Documentações/PlanoImplementacaoMudancaAgentes.pdf
+
+# Configurações locais de IDEs e editores
+.vscode/
+.idea/
+.cursor/
+.gemini/
+.antigravity/

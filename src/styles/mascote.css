@@ -1,0 +1,146 @@
+html,
+body,
+#mascote-root {
+  margin: 0;
+  padding: 0;
+  width: 228px;
+  height: 162px;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.mascote-stage {
+  position: relative;
+  width: 228px;
+  height: 162px;
+  background: transparent;
+  cursor: default;
+  touch-action: none;
+}
+
+.mascote-stage.is-hovering {
+  cursor: grab;
+}
+
+.mascote-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.mascote-canvas {
+  display: block;
+  width: 228px;
+  height: 162px;
+  background: transparent;
+}
+
+/* Balãozinho discreto no topo (entry/exit nativo via @starting-style + allow-discrete) */
+.mascote-bubble {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  translate: -50% 0;
+  max-width: 216px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #f1f5f9;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border: 1.5px solid #38bdf8;
+  box-shadow: 0 4px 12px rgba(2, 6, 23, 0.42);
+  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 1;
+  transition:
+    display,
+    opacity ease-out,
+    translate ease-out;
+  transition-duration: 0.18s;
+  transition-behavior: allow-discrete;
+}
+
+@starting-style {
+  .mascote-bubble {
+    opacity: 0;
+    translate: -50% -6px;
+  }
+}
+
+.mascote-bubble[hidden] {
+  display: none;
+  opacity: 0;
+  translate: -50% -6px;
+}
+
+.mascote-bubble.tone-listening {
+  border-color: #38bdf8;
+}
+
+.mascote-bubble.tone-thinking {
+  border-color: #fbbf24;
+}
+
+.mascote-bubble.tone-error {
+  border-color: #f87171;
+}
+
+.mascote-bubble-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  background: #38bdf8;
+}
+
+.tone-thinking .mascote-bubble-dot {
+  background: #fbbf24;
+}
+
+.tone-error .mascote-bubble-dot {
+  background: #f87171;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tone-listening .mascote-bubble-dot {
+    animation: hangai-pulse 1.1s ease-in-out infinite;
+  }
+}
+
+@keyframes hangai-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mascote-bubble {
+    translate: -50% 0;
+    transition-duration: 0.1s;
+  }
+
+  @starting-style {
+    .mascote-bubble {
+      translate: -50% 0;
+    }
+  }
+
+  .mascote-bubble[hidden] {
+    translate: -50% 0;
+  }
+}

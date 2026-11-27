@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-13T14:44:32.214630+00:00",
+  "canvasSize": 112,
+  "bottomMargin": 3,
+  "uniformScale": 0.606742,
+  "globalMaxCrop": {
+    "width": 178,
+    "height": 147
+  },
+  "chromaGuardRgb": [
+    1,
+    2,
+    3
+  ],
+  "states": {
+    "idle": {
+      "description": "Repouso com piscada",
+      "frameCount": 6,
+      "frames": [
+        "idle/frame_00.png",
+        "idle/frame_01.png",
+        "idle/frame_02.png",
+        "idle/frame_03.png",
+        "idle/frame_04.png",
+        "idle/frame_05.png"
+      ]
+    },
+    "run": {
+      "description": "Corrida para a direita",
+      "frameCount": 16,
+      "frames": [
+        "run/right_00.png",
+        "run/right_01.png",
+        "run/right_02.png",
+        "run/right_03.png",
+        "run/right_04.png",
+        "run/right_05.png",
+        "run/right_06.png",
+        "run/right_07.png",
+        "run/left_00.png",
+        "run/left_01.png",
+        "run/left_02.png",
+        "run/left_03.png",
+        "run/left_04.png",
+        "run/left_05.png",
+        "run/left_06.png",
+        "run/left_07.png"
+      ],
+      "right": [
+        "run/right_00.png",
+        "run/right_01.png",
+        "run/right_02.png",
+        "run/right_03.png",
+        "run/right_04.png",
+        "run/right_05.png",
+        "run/right_06.png",
+        "run/right_07.png"
+      ],
+      "left": [
+        "run/left_00.png",
+        "run/left_01.png",
+        "run/left_02.png",
+        "run/left_03.png",
+        "run/left_04.png",
+        "run/left_05.png",
+        "run/left_06.png",
+        "run/left_07.png"
+      ]
+    },
+    "wave": {
+      "description": "Acenando com a pata",
+      "frameCount": 4,
+      "frames": [
+        "wave/frame_00.png",
+        "wave/frame_01.png",
+        "wave/frame_02.png",
+        "wave/frame_03.png"
+      ]
+    },
+    "done": {
+      "description": "Pulo de conclusão",
+      "frameCount": 5,
+      "frames": [
+        "done/frame_00.png",
+        "done/frame_01.png",
+        "done/frame_02.png",
+        "done/frame_03.png",
+        "done/frame_04.png"
+      ]
+    },
+    "error": {
+      "description": "Frustração / confusão / facepalm",
+      "frameCount": 8,
+      "frames": [
+        "error/frame_00.png",
+        "error/frame_01.png",
+        "error/frame_02.png",
+        "error/frame_03.png",
+        "error/frame_04.png",
+        "error/frame_05.png",
+        "error/frame_06.png",
+        "error/frame_07.png"
+      ]
+    },
+    "listening": {
+      "description": "Alerta levantando a pata / ouvindo",
+      "frameCount": 6,
+      "frames": [
+        "listening/frame_00.png",
+        "listening/frame_01.png",
+        "listening/frame_02.png",
+        "listening/frame_03.png",
+        "listening/frame_04.png",
+        "listening/frame_05.png"
+      ]
+    },
+    "thinking": {
+      "description": "Pata no queixo / concentrada processando",
+      "frameCount": 6,
+      "frames": [
+        "thinking/frame_00.png",
+        "thinking/frame_01.png",
+        "thinking/frame_02.png",
+        "thinking/frame_03.png",
+        "thinking/frame_04.png",
+        "thinking/frame_05.png"
+      ]
+    },
+    "analyzing": {
+      "description": "Revisando / analisando (Edição IA)",
+      "frameCount": 6,
+      "frames": [
+        "analyzing/frame_00.png",
+        "analyzing/frame_01.png",
+        "analyzing/frame_02.png",
+        "analyzing/frame_03.png",
+        "analyzing/frame_04.png",
+        "analyzing/frame_05.png"
+      ]
+    },
+    "sleepy": {
+      "description": "Olhares e pálpebras ficando sonolentas",
+      "frameCount": 8,
+      "frames": [
+        "sleepy/frame_00.png",
+        "sleepy/frame_01.png",
+        "sleepy/frame_02.png",
+        "sleepy/frame_03.png",
+        "sleepy/frame_04.png",
+        "sleepy/frame_05.png",
+        "sleepy/frame_06.png",
+        "sleepy/frame_07.png"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "sourceFile": "Hamgai_Linha_0_Idle_6_Sprites_Corrigida.png",
+      "state": "idle",
+      "direction": null,
+      "framesGenerated": 6,
+      "cleanStats": {
+        "removedExternalPixels": 0,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_1_Correndo_Direita_8_Sprites.png",
+      "state": "run",
+      "direction": "right",
+      "framesGenerated": 8,
+      "cleanStats": {
+        "removedExternalPixels": 0,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_2_Correndo_Esquerda_8_Sprites.png",
+      "state": "run",
+      "direction": "left",
+      "framesGenerated": 8,
+      "cleanStats": {
+        "removedExternalPixels": 0,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_3_Acenando_Pata_4_Sprites.png",
+      "state": "wave",
+      "direction": null,
+      "framesGenerated": 4,
+      "cleanStats": {
+        "removedExternalPixels": 0,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_4_Pulando_5_Sprites.png",
+      "state": "done",
+      "direction": null,
+      "framesGenerated": 5,
+      "cleanStats": {
+        "removedExternalPixels": 313,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_5_Falha_Frustracao_Confusao_8_Sprites.png",
+      "state": "error",
+      "direction": null,
+      "framesGenerated": 8,
+      "cleanStats": {
+        "removedExternalPixels": 2,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_6_Esperando_Aprovacao_Resposta_6_Sprites.png",
+      "state": "listening",
+      "direction": null,
+      "framesGenerated": 6,
+      "cleanStats": {
+        "removedExternalPixels": 13,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_7_Trabalhando_Pensando_Processando_6_Sprites.png",
+      "state": "thinking",
+      "direction": null,
+      "framesGenerated": 6,
+      "cleanStats": {
+        "removedExternalPixels": 295,
+        "removedPocketPixels": 264
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_8_Revisando_Analisando_6_Sprites.png",
+      "state": "analyzing",
+      "direction": null,
+      "framesGenerated": 6,
+      "cleanStats": {
+        "removedExternalPixels": 860,
+        "removedPocketPixels": 0
+      }
+    },
+    {
+      "sourceFile": "Hamgai_Linha_9_Olhares_Cima_Ate_Diagonal_Inferior_Direita_8_Sprites.png",
+      "state": "sleepy",
+      "direction": null,
+      "framesGenerated": 8,
+      "cleanStats": {
+        "removedExternalPixels": 180,
+        "removedPocketPixels": 1520
+      }
+    }
+  ]
+}

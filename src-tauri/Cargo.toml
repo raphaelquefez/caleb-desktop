@@ -1,0 +1,47 @@
+[package]
+name = "caleb-desktop"
+version = "0.1.0"
+description = "C.A.L.E.B. Desktop — Governança nativa do KoboldCpp (CALEB.exe)"
+authors = ["CALEB Local"]
+edition = "2021"
+
+[lib]
+name = "caleb_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["process", "io-util", "time", "sync", "rt-multi-thread", "macros", "fs"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+cpal = "0.15"
+base64 = "0.22"
+ort = { version = "2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "cuda", "api-22"] }
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+regex = "1.11"
+libloading = "0.8"
+zstd = "0.13"
+scraper = "0.22"
+ego-tree = "0.10"
+lru = "0.12"
+tokenizers = { version = "0.21", default-features = false, features = ["fancy-regex"] }
+
+[dev-dependencies]
+libzim-rs = "0.1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_System_DataExchange",
+  "Win32_System_JobObjects",
+  "Win32_System_Memory",
+  "Win32_System_Threading",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging",
+] }
+
